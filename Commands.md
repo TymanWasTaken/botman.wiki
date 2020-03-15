@@ -1,5 +1,3 @@
-Commands
-=================
 ## Kick: 
 Kicks the user from the server. Requires kick permission <br>
 Args: 2 or more - user, reason
